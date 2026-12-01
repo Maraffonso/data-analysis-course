@@ -6,6 +6,9 @@ Los ejercicios están planteados como pedidos reales que podrías recibir en un 
 
 ---
 
+
+
+
 ## Ejercicio 1 — El reporte semanal para el jefe de planta
 
 Tu jefe te escribe: *"Necesito ver cómo viene la producción esta semana, envíame algo simple que pueda mirar en 5 segundos."*
